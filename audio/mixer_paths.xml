@@ -47,6 +47,8 @@
     <ctl name="Voip Dtx Mode" value="0" />
     <ctl name="TTY Mode" value="OFF" />
     <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia1" value="0" />
+    <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia2" value="0" />
+    <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia3" value="0" />
     <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia4" value="0" />
     <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia5" value="0" />
     <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia7" value="0" />
@@ -4418,18 +4420,22 @@
         <ctl name="USB_AUDIO_RX Audio Mixer MultiMedia2" value="1" />
     </path>
     <path name="hifi-playback">
+        <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia2" value="0" />
         <ctl name="TERT_MI2S_RX Audio Mixer MultiMedia2" value="1" />
     </path>
 
     <path name="hifi-playback speaker">
+        <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia2" value="0" />
         <ctl name="TERT_MI2S_RX Audio Mixer MultiMedia2" value="1" />
     </path>
 
     <path name="hifi-playback handset">
+        <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia2" value="0" />
         <ctl name="TERT_MI2S_RX Audio Mixer MultiMedia2" value="1" />
     </path>
 
     <path name="hifi-playback bt-a2dp">
+        <ctl name="TERT_MI2S_RX Audio Mixer MultiMedia2" value="0" />
         <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia2" value="1" />
     </path>
     <path name="hifi-record">
